@@ -1,0 +1,19 @@
+* bassman
+Vvin vin_int 0 DC 0 AC 1
+Rvin_rs in vin_int 0.001
+Cc1 in n1 2.5e-10
+Rr1 n1 out 125000
+Rr2 out n4 125000
+Rr3 in n3 56000
+Cc2 n3 n4 2e-08
+Cc3 n3 n6 2e-08
+Rr4 n4 n5 500000
+Rr5 n5 n6 12500
+Rr6 n6 0 12500
+.control
+set wr_singlescale
+ac lin 20000 1 20000
+wrdata bassman.dat v(out)
+quit
+.endc
+.end

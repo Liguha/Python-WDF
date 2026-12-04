@@ -1,0 +1,14 @@
+* parallel_rlc_notch
+Vvin vin_int 0 DC 0 AC 1
+Rvin_rs in vin_int 0.001
+Rrp in out 10000
+Llp in out 0.01
+Ccp in out 6.33257397764611e-07
+Rrload out 0 50
+.control
+set wr_singlescale
+ac lin 20000 1 20000
+wrdata parallel_rlc_notch.dat v(out)
+quit
+.endc
+.end

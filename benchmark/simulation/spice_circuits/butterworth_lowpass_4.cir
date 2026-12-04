@@ -1,0 +1,15 @@
+* butterworth_lowpass_4
+Vvin vin_int 0 DC 0 AC 1
+Rvin_rs in vin_int 50
+Ll1 in n1 0.0060905959900277
+Cc2 n1 0 5.88159977682403e-06
+Ll3 n1 n2 0.0147039994420601
+Cc4 n2 0 2.43623839601108e-06
+Rrload n2 0 50
+.control
+set wr_singlescale
+ac lin 20000 1 20000
+wrdata butterworth_lowpass_4.dat v(n2)
+quit
+.endc
+.end

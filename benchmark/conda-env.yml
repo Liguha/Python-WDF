@@ -1,0 +1,13 @@
+name: wdf-benchmark
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - sage
+  - ngspice
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - jupyterlab
+  - nbconvert

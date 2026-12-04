@@ -1,0 +1,15 @@
+* bridgedt_bandstop
+Vvin vin_int 0 DC 0 AC 1
+Rvin_rs in vin_int 0.001
+Rr1 0 n2 53800
+Rr2 in out 1000000
+Cc1 in n2 1.5e-08
+Cc2 n2 out 1.5e-08
+Rr3 0 out 1000000
+.control
+set wr_singlescale
+ac lin 20000 1 20000
+wrdata bridgedt_bandstop.dat v(out)
+quit
+.endc
+.end

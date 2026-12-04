@@ -1,0 +1,16 @@
+* twin_t_notch
+Vvin vin_int 0 DC 0 AC 1
+Rvin_rs in vin_int 0.001
+Rr1 in n1 10000
+Rr2 n1 out 10000
+Cc3 n1 0 3.18309886183791e-08
+Cc1 in n2 1.59154943091895e-08
+Cc2 n2 out 1.59154943091895e-08
+Rr3 n2 0 5000
+.control
+set wr_singlescale
+ac lin 20000 1 20000
+wrdata twin_t_notch.dat v(out)
+quit
+.endc
+.end

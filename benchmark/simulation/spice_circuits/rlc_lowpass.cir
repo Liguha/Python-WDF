@@ -1,0 +1,13 @@
+* rlc_lowpass
+Vvin vin_int 0 DC 0 AC 1
+Rvin_rs in vin_int 0.001
+Rr1 in n2 25
+Ll1 n2 out 0.01
+Cc1 out 0 1e-06
+.control
+set wr_singlescale
+ac lin 20000 1 20000
+wrdata rlc_lowpass.dat v(out)
+quit
+.endc
+.end
